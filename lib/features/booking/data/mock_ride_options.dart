@@ -1,0 +1,47 @@
+import 'package:taxi_service/core/theme/app_palette.dart';
+import 'package:taxi_service/shared/models/ride_option.dart';
+
+const mockRideOptions = <RideOption>[
+  RideOption(
+    id: 'standard_taxi',
+    tier: RideTier.business,
+    name: 'Standard Taxi',
+    vehicleModel: 'Sedan Taxi',
+    subtitle: 'Affordable AC rides for daily Kochi trips',
+    priceEstimate: 280,
+    arrivalMinutes: 4,
+    driverRating: 4.7,
+    seatCount: 4,
+    luggageCount: 2,
+    imageAsset: 'assets/images/taxi_standard_modern.jpg',
+    accentColor: AppPalette.success,
+  ),
+  RideOption(
+    id: 'city_taxi',
+    tier: RideTier.comfort,
+    name: 'City Taxi',
+    vehicleModel: 'City AC Sedan',
+    subtitle: 'Quick rides for MG Road, Edappally, and Kakkanad',
+    priceEstimate: 340,
+    arrivalMinutes: 3,
+    driverRating: 4.8,
+    seatCount: 4,
+    luggageCount: 2,
+    imageAsset: 'assets/images/taxi_city_modern.jpg',
+    accentColor: AppPalette.blue,
+  ),
+  RideOption(
+    id: 'family_taxi',
+    tier: RideTier.premium,
+    name: 'Family Taxi',
+    vehicleModel: 'Innova Family Cab',
+    subtitle: 'Spacious rides for airport runs and group travel',
+    priceEstimate: 520,
+    arrivalMinutes: 6,
+    driverRating: 4.9,
+    seatCount: 6,
+    luggageCount: 4,
+    imageAsset: 'assets/images/taxi_family_modern.jpg',
+    accentColor: AppPalette.primary,
+  ),
+];

@@ -1,0 +1,51 @@
+<svg width="900" height="420" viewBox="0 0 900 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="454" cy="353" rx="282" ry="25" fill="#070707"/>
+  <ellipse cx="454" cy="349" rx="238" ry="18" fill="#0B0D10"/>
+  <path d="M145 288H766C780 288 792 299 792 314V325H117V309C117 297 130 288 145 288Z" fill="url(#paint0_linear_comfort)"/>
+  <path d="M188 280L248 205C277 168 322 147 369 147H524C589 147 649 171 691 214L760 284H185C176 284 181 284 188 280Z" fill="url(#paint1_linear_comfort)"/>
+  <path d="M207 276L266 211C290 183 325 167 362 167H516C570 167 619 186 654 221L714 280H206C196 280 199 285 207 276Z" fill="url(#paint2_linear_comfort)"/>
+  <path d="M282 201H522C572 201 618 218 649 251L686 282H234L282 201Z" fill="url(#paint3_linear_comfort)"/>
+  <path d="M306 210H510C553 210 591 223 619 246L646 271H259L306 210Z" fill="url(#paint4_linear_comfort)"/>
+  <path d="M313 215H408L374 271H271L313 215Z" fill="#D1DDE6" fill-opacity="0.95"/>
+  <path d="M428 215H505C544 215 579 228 605 249L627 271H394L428 215Z" fill="#D8E4EB" fill-opacity="0.96"/>
+  <path d="M297 208C377 218 555 220 642 203" stroke="#E7F4FF" stroke-width="8" stroke-linecap="round" stroke-opacity="0.62"/>
+  <path d="M173 297H736" stroke="#8096FF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M166 310H744" stroke="#0E1115" stroke-width="8" stroke-linecap="round"/>
+  <path d="M779 299C801 300 817 310 817 325H792V314C792 307 787 302 779 299Z" fill="#101317"/>
+  <rect x="130" y="267" width="47" height="16" rx="8" fill="#F4EBDD"/>
+  <rect x="741" y="270" width="39" height="14" rx="7" fill="#F4EBDD"/>
+  <path d="M210 291C291 284 618 284 705 274" stroke="#505A69" stroke-width="4" stroke-linecap="round" stroke-opacity="0.42"/>
+  <path d="M216 277C273 268 334 264 397 264" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-opacity="0.2"/>
+  <circle cx="276" cy="323" r="51" fill="#090A0C"/>
+  <circle cx="276" cy="323" r="44" stroke="#5C6370" stroke-width="8"/>
+  <circle cx="276" cy="323" r="18" fill="#CCD0D7"/>
+  <circle cx="276" cy="323" r="9" fill="#9097A3"/>
+  <circle cx="652" cy="323" r="51" fill="#090A0C"/>
+  <circle cx="652" cy="323" r="44" stroke="#5C6370" stroke-width="8"/>
+  <circle cx="652" cy="323" r="18" fill="#CCD0D7"/>
+  <circle cx="652" cy="323" r="9" fill="#9097A3"/>
+  <defs>
+    <linearGradient id="paint0_linear_comfort" x1="454" y1="288" x2="454" y2="325" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#181C21"/>
+      <stop offset="1" stop-color="#080A0D"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_comfort" x1="474" y1="147" x2="474" y2="284" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#29303A"/>
+      <stop offset="0.52" stop-color="#13171C"/>
+      <stop offset="1" stop-color="#090B0D"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_comfort" x1="460" y1="167" x2="460" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#36404A"/>
+      <stop offset="0.4" stop-color="#192028"/>
+      <stop offset="1" stop-color="#0B0E12"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear_comfort" x1="460" y1="201" x2="460" y2="282" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2D3945"/>
+      <stop offset="1" stop-color="#0C1015"/>
+    </linearGradient>
+    <linearGradient id="paint4_linear_comfort" x1="452" y1="210" x2="452" y2="271" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8A98A7"/>
+      <stop offset="1" stop-color="#343D47"/>
+    </linearGradient>
+  </defs>
+</svg>

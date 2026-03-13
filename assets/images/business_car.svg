@@ -1,0 +1,54 @@
+<svg width="900" height="420" viewBox="0 0 900 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="452" cy="352" rx="280" ry="26" fill="#070707"/>
+  <ellipse cx="452" cy="348" rx="235" ry="18" fill="#0E1012"/>
+  <path d="M160 285H738C752 285 763 296 763 310V322H134V308C134 296 144 286 156 285H160Z" fill="url(#paint0_linear_business)"/>
+  <path d="M208 277L284 180C303 156 333 142 366 142H537C574 142 608 155 633 179L720 264C731 274 725 292 710 292H202C188 292 181 287 186 278L208 277Z" fill="url(#paint1_linear_business)"/>
+  <path d="M219 276L294 188C310 169 334 158 360 158H529C564 158 596 169 620 190L693 255C701 262 696 274 685 274H234C222 274 213 285 219 276Z" fill="url(#paint2_linear_business)"/>
+  <path d="M248 186H523C557 186 588 196 611 218L655 258H212L248 186Z" fill="url(#paint3_linear_business)"/>
+  <path d="M265 193H515C547 193 577 204 598 223L628 253H230L265 193Z" fill="url(#paint4_linear_business)"/>
+  <path d="M262 199H358L328 253H230L262 199Z" fill="#CAD9E4" fill-opacity="0.9"/>
+  <path d="M381 199H512C541 199 568 209 588 227L614 253H349L381 199Z" fill="#D6E2EA" fill-opacity="0.92"/>
+  <path d="M291 197C396 208 534 209 633 193" stroke="#EDF4F8" stroke-width="7" stroke-linecap="round" stroke-opacity="0.58"/>
+  <path d="M220 279C302 293 613 293 706 274" stroke="#0A0B0D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M196 294H707" stroke="#C7A56A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M189 309H714" stroke="#1A1D20" stroke-width="8" stroke-linecap="round"/>
+  <path d="M754 296C779 296 798 307 798 322H763V311C763 304 759 299 754 296Z" fill="#0F1113"/>
+  <path d="M144 321C144 304 161 291 181 291H214L194 321H144Z" fill="#0C0D10"/>
+  <rect x="155" y="264" width="48" height="16" rx="8" fill="#F3EADB"/>
+  <rect x="693" y="268" width="41" height="15" rx="7.5" fill="#F8EEE1"/>
+  <path d="M680 201L707 212" stroke="#E4C58A" stroke-width="5" stroke-linecap="round"/>
+  <path d="M225 272C267 263 319 259 365 259" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-opacity="0.22"/>
+  <path d="M226 284C319 286 573 286 683 276" stroke="#434A52" stroke-width="4" stroke-linecap="round" stroke-opacity="0.45"/>
+  <circle cx="264" cy="320" r="50" fill="#090A0C"/>
+  <circle cx="264" cy="320" r="43" stroke="#585D66" stroke-width="8"/>
+  <circle cx="264" cy="320" r="17" fill="#C9CDD2"/>
+  <circle cx="264" cy="320" r="9" fill="#8C9199"/>
+  <circle cx="650" cy="320" r="50" fill="#090A0C"/>
+  <circle cx="650" cy="320" r="43" stroke="#585D66" stroke-width="8"/>
+  <circle cx="650" cy="320" r="17" fill="#C9CDD2"/>
+  <circle cx="650" cy="320" r="9" fill="#8C9199"/>
+  <defs>
+    <linearGradient id="paint0_linear_business" x1="449" y1="285" x2="449" y2="322" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171A1E"/>
+      <stop offset="1" stop-color="#090B0D"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_business" x1="453" y1="142" x2="453" y2="292" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#23272C"/>
+      <stop offset="0.5" stop-color="#111317"/>
+      <stop offset="1" stop-color="#060708"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_business" x1="457" y1="158" x2="457" y2="274" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2D333A"/>
+      <stop offset="0.38" stop-color="#14181B"/>
+      <stop offset="1" stop-color="#0A0C0F"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear_business" x1="434" y1="186" x2="434" y2="258" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#222A31"/>
+      <stop offset="1" stop-color="#0A0D10"/>
+    </linearGradient>
+    <linearGradient id="paint4_linear_business" x1="429" y1="193" x2="429" y2="253" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7F8E9D"/>
+      <stop offset="1" stop-color="#2C343B"/>
+    </linearGradient>
+  </defs>
+</svg>
